@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: dvwa
+  labels:
+    app.kubernetes.io/name: dvwa
+    app.kubernetes.io/part-of: accuknox-security-assessment
+    environment: local-lab
+    # Audit and warn on Pod Security Standards without blocking DVWA's legacy Apache/MySQL entrypoint
+    pod-security.kubernetes.io/audit: restricted
+    pod-security.kubernetes.io/warn: restricted

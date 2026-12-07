@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.venv/
+venv/
+
+# PowerShell / IDE temporary files
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Kubernetes local kubeconfig or exported secrets (never commit credentials)
+kubeconfig*
+*.kubeconfig
+*.pem
+*.key
+.env
+.env.*
+secrets/
+
+# Temporary scratch / presentation build scripts
+*.swp
+*~

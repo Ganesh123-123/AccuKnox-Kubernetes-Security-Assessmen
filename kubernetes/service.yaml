@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dvwa-service
+  namespace: dvwa
+  labels:
+    app: dvwa
+    app.kubernetes.io/name: dvwa
+    environment: local-lab
+spec:
+  # ClusterIP keeps DVWA isolated inside the cluster (no public/external exposure).
+  # Access locally via: kubectl port-forward -n dvwa svc/dvwa-service 8080:80
+  type: ClusterIP
+  selector:
+    app: dvwa
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 80
